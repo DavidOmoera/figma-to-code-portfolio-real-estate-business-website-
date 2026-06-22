@@ -1,0 +1,53 @@
+.container,
+.subLinkContainer {
+  display: flex;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.container {
+  align-self: stretch;
+  background-color: var(--Grey-10);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--padding-16) var(--padding-162);
+  gap: var(--gap-20);
+  text-align: left;
+  font-size: var(--fs-18);
+  color: var(--Absolute-White);
+  font-family: var(--font-urbanist);
+}
+.subLinkContainer {
+  align-items: flex-start;
+  padding: var(--padding-10) var(--padding-0);
+  gap: 38px;
+}
+.link {
+  position: relative;
+  letter-spacing: -0.01em;
+  line-height: var(--lh-24);
+  font-weight: 500;
+}
+.socialIcon {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: var(--padding-10) var(--padding-0);
+  gap: var(--gap-10);
+}
+.button {
+  border-radius: var(--br-58);
+  background-color: var(--Grey-08);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-14);
+}
+.icon {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-01);
+  background-color: transparent;
+  height: var(--height-24);
+  width: var(--width-24);
+  position: relative;
+}

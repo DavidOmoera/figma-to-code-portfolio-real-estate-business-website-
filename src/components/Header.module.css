@@ -1,0 +1,161 @@
+.banner,
+.header {
+  align-self: stretch;
+  border-bottom: var(--border-6);
+  overflow: hidden;
+  display: flex;
+}
+.header {
+  flex-direction: column;
+  align-items: flex-start;
+  top: 0;
+  z-index: 99;
+  position: sticky;
+  text-align: center;
+  font-size: var(--fs-18);
+  color: var(--Absolute-White);
+  font-family: var(--font-urbanist);
+}
+.banner {
+  background-color: var(--Grey-10);
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-18) 160px var(--padding-16);
+  position: relative;
+  isolation: isolate;
+  gap: var(--gap-10);
+}
+.abstractDesignIcon {
+  height: 1282px;
+  width: 1920px;
+  position: absolute;
+  margin: 0 !important;
+  top: calc(50% - 641.5px);
+  left: calc(50% - 960px);
+  z-index: 0;
+  flex-shrink: 0;
+}
+.text,
+.textButton {
+  position: relative;
+  line-height: 150%;
+  font-weight: 500;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.textButton {
+  text-decoration: underline;
+  z-index: 2;
+}
+.button {
+  margin: 0 !important;
+  position: absolute;
+  top: calc(50% - 16.5px);
+  right: 32px;
+  border-radius: 75px;
+  background-color: var(--color-gray-300);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-4);
+  z-index: 3;
+  flex-shrink: 0;
+}
+.icon {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-01);
+  background-color: transparent;
+  height: var(--height-24);
+  width: var(--width-24);
+  position: relative;
+}
+.navigationBar {
+  align-self: stretch;
+  background-color: var(--Grey-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--padding-20) var(--padding-162);
+  position: relative;
+  isolation: isolate;
+  gap: var(--gap-20);
+}
+.logo {
+  height: var(--height-48);
+  width: 160px;
+  display: flex;
+  align-items: flex-end;
+  gap: 10.2px;
+}
+.symbolIcon {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-01);
+  background-color: transparent;
+  height: var(--height-48);
+  width: var(--width-48);
+  position: relative;
+}
+.textWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: var(--padding-0) var(--padding-0) 12.9px;
+}
+.textIcon {
+  width: 101.8px;
+  height: 20.5px;
+  position: relative;
+}
+.button2 {
+  cursor: pointer;
+  border: var(--border-6);
+  padding: var(--padding-14) var(--padding-23);
+  background-color: var(--Grey-08);
+  border-radius: var(--br-10);
+  display: flex;
+  align-items: center;
+  z-index: 1;
+}
+.button2:hover {
+  background-color: var(--color-darkslategray-100);
+  border: var(--border-7);
+  box-sizing: border-box;
+}
+.buttonsContainer,
+.text2 {
+  text-align: left;
+  font-size: var(--fs-18);
+  color: var(--Absolute-White);
+  font-family: var(--font-urbanist);
+}
+.text2 {
+  position: relative;
+  line-height: 150%;
+  font-weight: 500;
+}
+.buttonsContainer {
+  margin: 0 !important;
+  position: absolute;
+  top: calc(50% - 27.5px);
+  left: calc(50% - 203px);
+  display: flex;
+  align-items: center;
+  gap: var(--gap-30);
+  z-index: 2;
+}
+.button3 {
+  border-radius: var(--br-10);
+  background-color: var(--Grey-08);
+  border: var(--border-6);
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-12) var(--padding-23);
+}
+.buttonLabel {
+  position: relative;
+  line-height: 150%;
+  font-weight: 500;
+}

@@ -1,0 +1,112 @@
+.subContainer {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-end;
+  gap: var(--gap-200);
+  text-align: left;
+  font-size: var(--fs-48);
+  color: var(--Absolute-White);
+  font-family: var(--font-urbanist);
+}
+.textContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  isolation: isolate;
+  gap: var(--gap-14);
+  min-width: 780px;
+}
+.heading,
+.paragraph {
+  align-self: stretch;
+  position: relative;
+  line-height: 150%;
+  flex-shrink: 0;
+}
+.heading {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 600;
+  font-family: inherit;
+  z-index: 0;
+}
+.paragraph {
+  font-size: var(--fs-18);
+  font-weight: 500;
+  color: var(--Grey-60);
+  z-index: 1;
+}
+.abstractDesign {
+  width: var(--width-68_4);
+  height: var(--height-30);
+  margin: 0 !important;
+  position: absolute;
+  top: -40px;
+  left: -20px;
+  display: flex;
+  align-items: flex-end;
+  gap: var(--gap-6);
+  z-index: 2;
+  flex-shrink: 0;
+}
+.abstractDesignChild {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-01);
+  background-color: transparent;
+  height: var(--height-30);
+  width: var(--width-30);
+  position: relative;
+}
+.abstractDesignInner {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-0) var(--padding-0) var(--padding-6);
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+.frameChild {
+  width: var(--width-18);
+  height: var(--height-18);
+  position: relative;
+}
+.frameDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: var(--padding-0) var(--padding-0) var(--padding-10_8);
+}
+.frameItem {
+  width: var(--width-8_4);
+  height: var(--height-8_4);
+  position: relative;
+}
+.button {
+  cursor: pointer;
+  border: var(--border-6);
+  padding: var(--padding-16) var(--padding-23);
+  background-color: var(--Grey-10);
+  border-radius: var(--br-10);
+  display: flex;
+  align-items: center;
+}
+.button:hover {
+  background-color: var(--color-dimgray-200);
+  border: var(--border-7);
+  box-sizing: border-box;
+}
+.text {
+  position: relative;
+  font-size: var(--fs-18);
+  line-height: 150%;
+  font-weight: 500;
+  font-family: var(--font-urbanist);
+  color: var(--Absolute-White);
+  text-align: left;
+}

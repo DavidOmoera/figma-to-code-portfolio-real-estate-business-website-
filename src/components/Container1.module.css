@@ -1,0 +1,67 @@
+.container {
+  flex: 1;
+  border-radius: var(--br-12);
+  background-color: var(--Grey-10);
+  border: var(--border-6);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--padding-38) var(--padding-19);
+  position: relative;
+  isolation: isolate;
+  gap: var(--gap-20);
+  min-width: var(--min-w-341);
+  max-width: var(--max-w-455);
+  text-align: center;
+  font-size: var(--fs-20);
+  color: var(--Absolute-White);
+  font-family: var(--font-urbanist);
+}
+.container2,
+.iconContainer {
+  border-radius: var(--br-100);
+  border: var(--border-8);
+  display: flex;
+  align-items: center;
+}
+.iconContainer {
+  background: var(--gradient-1);
+  padding: var(--padding-8) var(--padding-9);
+  z-index: 0;
+  flex-shrink: 0;
+}
+.container2 {
+  background: var(--gradient-2);
+  padding: var(--padding-12) var(--padding-13);
+}
+.icon {
+  height: var(--height-34);
+  width: var(--width-34);
+  position: relative;
+}
+.labels {
+  margin: 0;
+  align-self: stretch;
+  position: relative;
+  font-size: inherit;
+  line-height: 150%;
+  font-weight: 600;
+  font-family: inherit;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.icon2 {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-01);
+  background-color: transparent;
+  width: var(--width-34);
+  height: var(--height-34);
+  position: absolute;
+  margin: 0 !important;
+  top: 20px;
+  right: 20px;
+  z-index: 2;
+  flex-shrink: 0;
+}
