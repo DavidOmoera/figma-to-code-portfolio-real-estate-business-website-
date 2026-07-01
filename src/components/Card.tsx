@@ -22,19 +22,19 @@ const Card: FunctionComponent<CardType> = ({
     <section className={[styles.card, className].join(" ")}>
       <div className={styles.container}>
         <div className={styles.subContainer}>
-          <img className={styles.shapeIcon} alt="" src="/Shape.svg" />
+          <img className={styles.shapeIcon} alt="" src={`${import.meta.env.BASE_URL}Shape.svg`} />
         </div>
         <div className={styles.subContainer}>
-          <img className={styles.shapeIcon} alt="" src="/Shape.svg" />
+          <img className={styles.shapeIcon} alt="" src={`${import.meta.env.BASE_URL}Shape.svg`} />
         </div>
         <div className={styles.subContainer}>
-          <img className={styles.shapeIcon} alt="" src="/Shape.svg" />
+          <img className={styles.shapeIcon} alt="" src={`${import.meta.env.BASE_URL}Shape.svg`} />
         </div>
         <div className={styles.subContainer}>
-          <img className={styles.shapeIcon} alt="" src="/Shape.svg" />
+          <img className={styles.shapeIcon} alt="" src={`${import.meta.env.BASE_URL}Shape.svg`} />
         </div>
         <div className={styles.subContainer}>
-          <img className={styles.shapeIcon} alt="" src="/Shape.svg" />
+          <img className={styles.shapeIcon} alt="" src={`${import.meta.env.BASE_URL}Shape.svg`} />
         </div>
       </div>
       <div className={styles.textContainer}>

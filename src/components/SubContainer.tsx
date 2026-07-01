@@ -66,7 +66,7 @@ const SubContainer: FunctionComponent<SubContainerType> = ({
           <img
             className={styles.abstractDesignChild}
             alt=""
-            src="/Frame-3186.svg"
+            src={`${import.meta.env.BASE_URL}Frame-3186.svg`}
           />
           <button
             className={styles.abstractDesignInner}
@@ -75,14 +75,14 @@ const SubContainer: FunctionComponent<SubContainerType> = ({
             <img
               className={styles.frameChild}
               alt=""
-              src="/Frame-3187.svg"
+              src={`${import.meta.env.BASE_URL}Frame-3187.svg`}
             />
           </button>
           <div className={styles.frameDiv} style={frameDivStyle}>
             <img
               className={styles.frameItem}
               alt=""
-              src="/Frame-3188.svg"
+              src={`${import.meta.env.BASE_URL}Frame-3188.svg`}
             />
           </div>
         </div>

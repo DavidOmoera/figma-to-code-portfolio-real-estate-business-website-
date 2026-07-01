@@ -46,7 +46,7 @@ const FrameComponent1111: FunctionComponent<FrameComponent1111Type> = ({
               </div>
               <div className={styles.subContainer2}>
                 <div className={styles.shape} />
-                <img className={styles.icon} alt="" src="/Icon1.svg" />
+                <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon1.svg`} />
                 <div className={styles.textContainer2}>
                   <div className={styles.text}>✨</div>
                   <div className={styles.text2}>D</div>
@@ -114,13 +114,13 @@ const FrameComponent1111: FunctionComponent<FrameComponent1111Type> = ({
             <img
               className={styles.abstractDesignIcon}
               alt=""
-              src="/Abstract-Design3.svg"
+              src={`${import.meta.env.BASE_URL}Abstract-Design3.svg`}
             />
             <img
               className={styles.imageIcon}
               loading="lazy"
               alt=""
-              src="/Image15@2x.png"
+              src={`${import.meta.env.BASE_URL}Image15@2x.png`}
             />
           </div>
         </div>

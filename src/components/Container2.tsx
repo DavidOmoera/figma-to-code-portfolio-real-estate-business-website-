@@ -14,10 +14,10 @@ const Container2: FunctionComponent<Container2Type> = ({ className = "" }) => {
       </h3>
       <div className={styles.buttonsContainer}>
         <button className={styles.button}>
-          <img className={styles.icon} alt="" src="/Icon6.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon6.svg`} />
         </button>
         <button className={styles.button2}>
-          <img className={styles.icon} alt="" src="/Icon6.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon6.svg`} />
         </button>
       </div>
     </section>

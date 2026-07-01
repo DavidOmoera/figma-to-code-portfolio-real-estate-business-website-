@@ -16,16 +16,16 @@ const Container3: FunctionComponent<Container3Type> = ({ className = "" }) => {
       </div>
       <div className={styles.socialIcon}>
         <div className={styles.button}>
-          <img className={styles.icon} alt="" src="/Icon11.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon11.svg`} />
         </div>
         <div className={styles.button}>
-          <img className={styles.icon} alt="" src="/Icon12.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon12.svg`} />
         </div>
         <div className={styles.button}>
-          <img className={styles.icon} alt="" src="/Icon13.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon13.svg`} />
         </div>
         <div className={styles.button}>
-          <img className={styles.icon} alt="" src="/Icon14.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon14.svg`} />
         </div>
       </div>
     </div>

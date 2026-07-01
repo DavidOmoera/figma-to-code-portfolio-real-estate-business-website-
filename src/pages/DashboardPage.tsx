@@ -39,7 +39,7 @@ const DashboardPage: FC = () => {
       <aside className={`${styles.sidebar} ${isSidebarOpen ? '' : styles.sidebarClosed}`}>
         <div className={styles.sidebarHeader}>
           <div className={styles.logo}>
-            <img src="/Symbol.svg" alt="Estatein" className={styles.logoIcon} />
+            <img src={`${import.meta.env.BASE_URL}Symbol.svg`} alt="Estatein" className={styles.logoIcon} />
             {isSidebarOpen && <span className={styles.logoText}>Estatein</span>}
           </div>
           <button className={styles.menuBtn} onClick={() => setSidebarOpen(!isSidebarOpen)}>
@@ -89,7 +89,7 @@ const DashboardPage: FC = () => {
             <button className={styles.iconBtn}>
               <Bell size={20} />
             </button>
-            <img src="/Profile1@2x.png" alt="Profile" className={styles.profilePic} />
+            <img src={`${import.meta.env.BASE_URL}Profile1@2x.png`} alt="Profile" className={styles.profilePic} />
           </div>
         </header>
 

@@ -33,7 +33,7 @@ const Container1: FunctionComponent<Container1Type> = ({
         </div>
       </div>
       <h3 className={styles.labels}>{labels}</h3>
-      <img className={styles.icon2} alt="" src="/Icon1.svg" />
+      <img className={styles.icon2} alt="" src={`${import.meta.env.BASE_URL}Icon1.svg`} />
     </div>
   );
 };

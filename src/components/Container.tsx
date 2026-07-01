@@ -10,19 +10,19 @@ const Container: FunctionComponent<ContainerType> = ({ className = "" }) => {
     <div className={[styles.container, className].join(" ")}>
       <div className={styles.subContainer}>
         <div className={styles.logo}>
-          <img className={styles.symbolIcon} alt="" src="/Symbol.svg" />
+          <img className={styles.symbolIcon} alt="" src={`${import.meta.env.BASE_URL}Symbol.svg`} />
           <div className={styles.textWrapper}>
-            <img className={styles.textIcon} alt="" src="/Text.svg" />
+            <img className={styles.textIcon} alt="" src={`${import.meta.env.BASE_URL}Text.svg`} />
           </div>
         </div>
         <div className={styles.inputFeild}>
-          <img className={styles.icon} alt="" src="/Icon8.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon8.svg`} />
           <input
             className={styles.addressInfo}
             placeholder="Enter Your Email"
             type="text"
           />
-          <img className={styles.icon2} alt="" src="/Icon10.svg" />
+          <img className={styles.icon2} alt="" src={`${import.meta.env.BASE_URL}Icon10.svg`} />
         </div>
       </div>
       <div className={styles.footerLinkContainer}>

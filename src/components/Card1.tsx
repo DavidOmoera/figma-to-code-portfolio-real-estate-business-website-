@@ -31,15 +31,15 @@ const Card1: FunctionComponent<Card1Type> = ({
         </div>
         <div className={styles.subContainer}>
           <button className={styles.container2}>
-            <img className={styles.icon} alt="" src="/Icon41.svg" />
+            <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon41.svg`} />
             <div className={styles.text}>{text}</div>
           </button>
           <div className={styles.container3}>
-            <img className={styles.icon} alt="" src="/Icon9.svg" />
+            <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon9.svg`} />
             <div className={styles.text2}>{text1}</div>
           </div>
           <div className={styles.container3}>
-            <img className={styles.icon3} alt="" src="/Icon7@2x.png" />
+            <img className={styles.icon3} alt="" src={`${import.meta.env.BASE_URL}Icon7@2x.png`} />
             <div className={styles.text2}>Villa</div>
           </div>
         </div>

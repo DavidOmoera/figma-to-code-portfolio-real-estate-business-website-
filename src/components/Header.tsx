@@ -14,7 +14,7 @@ const Header: FunctionComponent<HeaderType> = ({ className = "" }) => {
         <img
           className={styles.abstractDesignIcon}
           alt=""
-          src="/Abstract-Design1.svg"
+          src={`${import.meta.env.BASE_URL}Abstract-Design1.svg`}
         />
         <div className={styles.text}>
           ✨ Built Pixel-Perfect from Figma
@@ -29,18 +29,18 @@ const Header: FunctionComponent<HeaderType> = ({ className = "" }) => {
           View Original Figma
         </a>
         <div className={styles.button}>
-          <img className={styles.icon} alt="" src="/Icon.svg" />
+          <img className={styles.icon} alt="" src={`${import.meta.env.BASE_URL}Icon.svg`} />
         </div>
       </div>
       <div className={styles.navigationBar}>
         <div className={styles.logo}>
-          <img className={styles.symbolIcon} alt="" src="/Symbol.svg" />
+          <img className={styles.symbolIcon} alt="" src={`${import.meta.env.BASE_URL}Symbol.svg`} />
           <div className={styles.textWrapper}>
             <img
               className={styles.textIcon}
               loading="lazy"
               alt=""
-              src="/Text.svg"
+              src={`${import.meta.env.BASE_URL}Text.svg`}
             />
           </div>
         </div>

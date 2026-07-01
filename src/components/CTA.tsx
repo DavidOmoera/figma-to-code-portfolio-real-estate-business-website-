@@ -11,12 +11,12 @@ const CTA: FunctionComponent<CTAType> = ({ className = "" }) => {
       <img
         className={styles.abstractDesignIcon}
         alt=""
-        src="/Abstract-Design.svg"
+        src={`${import.meta.env.BASE_URL}Abstract-Design.svg`}
       />
       <img
         className={styles.abstractDesignIcon2}
         alt=""
-        src="/Abstract-Design2.svg"
+        src={`${import.meta.env.BASE_URL}Abstract-Design2.svg`}
       />
       <div className={styles.textContainer}>
         <h2 className={styles.heading}>
